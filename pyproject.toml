@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "runledge-openai-agents"
+version = "0.1.0"
+description = "Runledge Gate tool guardrails for the OpenAI Agents SDK — check function-tool calls against your rules before they run, and record what ran."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Runledge" }]
+keywords = ["openai", "agents", "guardrails", "approvals", "audit"]
+dependencies = [
+    "httpx>=0.23",
+    "openai-agents>=0.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://runledge.com"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/runledge_openai_agents"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
