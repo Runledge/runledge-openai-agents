@@ -39,7 +39,7 @@ guardrail attached, calls are checked but not recorded by this door.
 ## Install
 
 ```sh
-pip install runledge-openai-agents
+pip install git+https://github.com/Runledge/runledge-openai-agents
 ```
 
 Wire both guardrails onto each function tool you connect to the Gate:
